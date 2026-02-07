@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modified Calculator</title>
+
+    <link rel="stylesheet" type="text/css" href="styles.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body style="background-color: aquamarine;">
+    <div class="container">
+        <h1>SUM OF TWO VARIABLES</h1>
+        <form>
+            <label for="fn">First Number</label><br>
+            <input type="number" id="fn"><br><br>
+            <label for="sn">Second Number</label><br>
+            <input type="number" id="sn"><br><br>
+            <p id="answer">The sum of the two variables is</p>
+            <button type="button" class="btn btn-primary" onclick="sum()">Calculate</button>
+            <button type="button" class="btn btn-success" onclick="window.location.reload()">Refresh</button>
+        </form>
+    </div>
+    <script>
+        function sum(){
+            var var1 = document.getElementById("fn").value;
+            var var2 = document.getElementById("sn").value;
+            var answer = Number(var1) + Number(var2);
+            document.getElementById("answer").innerHTML="The sum of the two variables is " +  answer;
+        }
+    </script>
+</body>
+</html>
